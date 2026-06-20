@@ -1,0 +1,8 @@
+www
+mail
+ftp
+dev
+test
+ns1
+ns2
+api

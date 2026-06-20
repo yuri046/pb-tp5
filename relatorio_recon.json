@@ -1,0 +1,113 @@
+{
+    "data": "2026-06-20 18:50:36.287058",
+    "alvo": "zonetransfer.me",
+    "dns": {
+        "registros": {
+            "A": [
+                "5.196.105.14"
+            ],
+            "AAAA": "erro: The DNS response does not contain an answer to the question: zonetransfer.me. IN AAAA",
+            "MX": [
+                "20 ASPMX4.GOOGLEMAIL.COM.",
+                "20 ASPMX2.GOOGLEMAIL.COM.",
+                "20 ASPMX3.GOOGLEMAIL.COM.",
+                "10 ALT1.ASPMX.L.GOOGLE.COM.",
+                "10 ALT2.ASPMX.L.GOOGLE.COM.",
+                "0 ASPMX.L.GOOGLE.COM.",
+                "20 ASPMX5.GOOGLEMAIL.COM."
+            ],
+            "TXT": [
+                "\"google-site-verification=tyP28J7JAUHA9fw2sHXMgcCC0I6XBmmoVi04VlMewxA\""
+            ],
+            "NS": [
+                "nsztm1.digi.ninja.",
+                "nsztm2.digi.ninja."
+            ]
+        },
+        "subdominios": [
+            {
+                "host": "www.zonetransfer.me",
+                "ip": "5.196.105.14"
+            }
+        ]
+    },
+    "nmap": {
+        "5.196.105.14": {
+            "estado": "up",
+            "portas": [
+                {
+                    "porta": 23,
+                    "protocolo": "tcp",
+                    "estado": "filtered",
+                    "servico": "",
+                    "versao": "",
+                    "script": {}
+                },
+                {
+                    "porta": 25,
+                    "protocolo": "tcp",
+                    "estado": "filtered",
+                    "servico": "",
+                    "versao": "",
+                    "script": {}
+                },
+                {
+                    "porta": 26,
+                    "protocolo": "tcp",
+                    "estado": "filtered",
+                    "servico": "",
+                    "versao": "",
+                    "script": {}
+                },
+                {
+                    "porta": 80,
+                    "protocolo": "tcp",
+                    "estado": "filtered",
+                    "servico": "",
+                    "versao": "",
+                    "script": {}
+                },
+                {
+                    "porta": 81,
+                    "protocolo": "tcp",
+                    "estado": "open",
+                    "servico": "Apache httpd",
+                    "versao": "",
+                    "script": {
+                        "http-dombased-xss": "Couldn't find any DOM based XSS.",
+                        "http-csrf": "Couldn't find any CSRF vulnerabilities.",
+                        "http-server-header": "Apache",
+                        "http-stored-xss": "Couldn't find any stored XSS vulnerabilities."
+                    }
+                },
+                {
+                    "porta": 443,
+                    "protocolo": "tcp",
+                    "estado": "filtered",
+                    "servico": "",
+                    "versao": "",
+                    "script": {}
+                },
+                {
+                    "porta": 1900,
+                    "protocolo": "tcp",
+                    "estado": "filtered",
+                    "servico": "",
+                    "versao": "",
+                    "script": {}
+                },
+                {
+                    "porta": 8080,
+                    "protocolo": "tcp",
+                    "estado": "open",
+                    "servico": "",
+                    "versao": "",
+                    "script": {
+                        "http-aspnet-debug": "ERROR: Script execution failed (use -d to debug)",
+                        "http-vuln-cve2014-3704": "ERROR: Script execution failed (use -d to debug)"
+                    }
+                }
+            ]
+        }
+    }
+}
